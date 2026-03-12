@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Ex01-OlaMundo/Ex01-OlaMundo.csproj" />
+  <Project Path="Ex02-NomeUsuario/Ex02-NomeUsuario.csproj" />
+  <Project Path="Ex03-SomaNumeros/Ex03-SomaNumeros.csproj" />
+  <Project Path="Ex04-MediaNotas/Ex04-MediaNotas.csproj" />
+  <Project Path="Ex05-CelsiusFahrenheit/Ex05-CelsiusFahrenheit.csproj" />
+  <Project Path="Ex06-DobroNumero/Ex06-DobroNumero.csproj" />
+  <Project Path="Ex07-DolarReal/Ex07-DolarReal.csproj" />
+</Solution>
